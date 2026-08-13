@@ -1,0 +1,48 @@
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div id="mydiv"><h1>Java Script can change the attribute of the javascript</h1></div>
+    <button id="myButton">Turn on the Bulb</button>
+    <img id="myImage" src="OIP.webp">
+    <button id="myButton2">Turn off the Bulb</button>
+    <script src="bulb.js"></script>
+</body>
+</html> -->
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Bulb ON OFF</title>
+</head>
+<body>
+
+    <h2>Bulb ON / OFF</h2>
+
+    <img id="bulb" 
+         src="https://www.w3schools.com/js/pic_bulboff.gif" 
+         width="150">
+
+    <br><br>
+
+    <button onclick="turnOn()">Turn ON</button>
+    <button onclick="turnOff()">Turn OFF</button>
+
+    <script>
+        function turnOn() {
+            document.getElementById("bulb").src =
+            "https://www.w3schools.com/js/pic_bulbon.gif";
+        }
+
+        function turnOff() {
+            document.getElementById("bulb").src =
+            "https://www.w3schools.com/js/pic_bulboff.gif";
+        }
+    </script>
+
+</body>
+</html>
